@@ -1,0 +1,28 @@
+name: Update readme
+
+on:
+  schedule:
+    - cron: "0 5 * * *" # daily, early morning UK time
+  workflow_dispatch: # adds a "Run workflow" button
+
+permissions:
+  contents: write
+
+jobs:
+  readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Build profile.svg
+        run: node build-svg.js
+      - name: Commit if changed
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add profile.svg
+          git diff --cached --quiet && exit 0
+          git commit -m 'Update profile.svg'
+          git push
