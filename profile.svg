@@ -59,7 +59,7 @@
   <g transform="translate(10 47)">
     <g class="msg" style="animation-delay:2.60s">
       <rect class="bubble" width="413" height="62" rx="18"/>
-      <text x="15" y="27">I live in Durham, UK – it's supposed to be 8° C</text><text x="15" y="50">(46° F) and 🌦️ here today.</text>
+      <text x="15" y="27">I live in Durham, UK – it's supposed to be 9° C</text><text x="15" y="50">(48° F) and 🌦️ here today.</text>
     </g>
   </g>
   <g transform="translate(10 117)">
@@ -115,8 +115,8 @@
   </g>
   <g transform="translate(10 392)">
     <g class="msg" style="animation-delay:9.00s">
-      <rect class="bubble" width="208" height="39" rx="18"/>
-      <text x="15" y="27">Enjoy your Friday! ✌🏻</text>
+      <rect class="bubble" width="231" height="39" rx="18"/>
+      <text x="15" y="27">Enjoy your Saturday! ✌🏻</text>
     </g>
   </g>
 </svg>
